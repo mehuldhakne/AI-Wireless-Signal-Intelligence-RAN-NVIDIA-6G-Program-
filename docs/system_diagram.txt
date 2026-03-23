@@ -1,0 +1,19 @@
+Wireless Signal
+      │
+      ▼
+Signal Generator (BPSK/QPSK)
+      │
+      ▼
+Channel Noise (AWGN)
+      │
+      ▼
+Dataset Creation
+      │
+      ▼
+Neural Network Training
+      │
+      ▼
+AI Signal Classifier
+      │
+      ▼
+Prediction (BPSK / QPSK)
